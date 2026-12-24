@@ -15,10 +15,10 @@ Tablas utilizadas:
                   
 **Etapas del análisis**
 
-Paso 1. Explorar el esquema
-Paso 2. Extraer y limpiar datos
-**Paso 3:** Calcular KPI's financieros
-**Paso 4:** Validar resultados y QA (Quality Assurance)
+1. Explorar el esquema
+2. Extraer y limpiar datos
+3. Calcular KPI's financieros
+4. Validar resultados y QA (Quality Assurance)
 
 
 ### Abrir en Google Sheets
