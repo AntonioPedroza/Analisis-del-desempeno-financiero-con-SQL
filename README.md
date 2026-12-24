@@ -3,7 +3,7 @@
 **Datasets utilizados**
 AdventureWorks: 
 Tablas utilizadas: 
-ventas_2017: transacciones de líneas de pedido (2017). Grano: una línea por producto y pedido.
+ventas_2017: transacciones de líneas de pedido (2017). Grano: una línea por producto y pedido. 
 productos: catálogo con atributos, costo y precio unitario por ClaveProducto.
 productos_categorias: jerarquía categoría/subcategoría para enriquecer productos.
 clientes: maestro de clientes con segmento y ubicación.
