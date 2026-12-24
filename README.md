@@ -6,14 +6,15 @@ AdventureWorks:
 
 Tablas utilizadas: 
 
-ventas_2017: transacciones de líneas de pedido (2017). Grano: una línea por producto y pedido. 
-productos: catálogo con atributos, costo y precio unitario por ClaveProducto.
-productos_categorias: jerarquía categoría/subcategoría para enriquecer productos.
-clientes: maestro de clientes con segmento y ubicación.
-territorios: mapa de ClaveTerritorio → país y continente.
-campanas: gasto de marketing por territorio/campaña.
+-ventas_2017: transacciones de líneas de pedido (2017). Grano: una línea por producto y pedido. 
+-productos: catálogo con atributos, costo y precio unitario por ClaveProducto.
+-productos_categorias: jerarquía categoría/subcategoría para enriquecer productos.
+-clientes: maestro de clientes con segmento y ubicación.
+-territorios: mapa de ClaveTerritorio → país y continente.
+-campanas: gasto de marketing por territorio/campaña.
                   
 **Etapas del análisis**
+
 Paso 1: Explorar el esquema
 Paso 2: Extraer y limpiar datos
 Paso 3: Calcular KPI's financieros
